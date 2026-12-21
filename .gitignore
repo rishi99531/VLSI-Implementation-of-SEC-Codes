@@ -1,0 +1,28 @@
+# Simulation outputs
+build/
+*.vcd
+*.vvp
+*.wdb
+*.wcfg
+xsim.dir/
+.Xil/
+isim/
+work/
+transcript
+
+# Xilinx-generated files
+*.jou
+*.log
+*.pb
+*.cache/
+*.runs/
+*.sim/
+*.hw/
+*.ip_user_files/
+*.srcs/
+
+# Editor / OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
